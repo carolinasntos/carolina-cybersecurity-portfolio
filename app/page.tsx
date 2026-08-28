@@ -31,14 +31,14 @@ export default function Home() {
       <section className="hero" id="home">
         <div className="hero-grid" aria-hidden="true" /><div className="hero-signal hero-signal-one" aria-hidden="true" /><div className="hero-signal hero-signal-two" aria-hidden="true" />
         <div className="hero-content">
-          <p className="eyebrow"><Terminal size={15} /> COMPUTER SCIENCE · CYBERSECURITY · NETWORKS</p>
+          <p className="eyebrow"><Terminal size={15} /> OPEN TO WORK · REMOTE · SECURITY & THREAT RESEARCH</p>
           <h1>Building resilient systems.<br /><span>Securing what connects us.</span></h1>
-          <p className="hero-intro">I&apos;m Carolina de los Santos, a Computer Science and Technology engineer focused on cybersecurity, network infrastructure, and secure digital systems.</p>
+          <p className="hero-intro">I&apos;m Carolina de los Santos Resendiz, a Computer Science engineer focused on cybersecurity, network infrastructure, and secure digital systems.</p>
           <div className="hero-actions"><a className="primary-button" href="#work">Explore my work <ArrowDownRight size={18} /></a><a className="text-link" href="mailto:carolina.delossantos@outlook.com">Get in touch <ArrowUpRight size={16} /></a></div>
         </div>
         <div className="hero-console" aria-label="Professional profile summary">
           <div className="console-bar"><i /><i /><i /><span>profile.sh</span></div>
-          <div className="console-body"><p><b>$</b> whoami</p><p className="console-answer">Carolina de los Santos</p><p><b>$</b> cat focus.txt</p><p className="console-answer">Cybersecurity<br />Network Engineering<br />Secure Development</p><p><b>$</b> status</p><p className="console-answer status-line"><span /> learning · building · securing</p></div>
+          <div className="console-body"><p><b>$</b> whoami</p><p className="console-answer">Carolina de los Santos Resendiz</p><p><b>$</b> cat focus.txt</p><p className="console-answer">Cybersecurity<br />Network Engineering<br />Secure Development</p><p><b>$</b> status</p><p className="console-answer status-line"><span /> learning · building · securing</p></div>
         </div>
         <div className="scroll-note">SCROLL TO EXPLORE <span /></div>
       </section>
